@@ -11,8 +11,8 @@
 
 <img align="right" width="170" src="https://github.com/apoorvarshneya.png" alt="avatar" />
 
-- 🩺 Final-year Nursing Intern
-- 💻 Building websites and AI tools alongside my nursing internship
+- new new new
+- 💻 Building websit and AI tools alongside my nursing internship
 - 🤖 Exploring the best AI tools in every field
 - 🎯 Currently learning: web development & AI agents
 - 🤝 Looking to collaborate on web and AI projects
