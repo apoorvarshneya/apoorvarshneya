@@ -6,7 +6,7 @@ Mostly hardware and firmware, sometimes web apps. 👋 Hi there! I'm Apoorv, a f
 
 ## 👤 About me
 
-- 🩺 Final-year nursing intern
+- 🩺 Final-year 
 - 🔧 Working on embedded systems and microcontroller projects
 - 🧠 Learning on-device AI: running models on small hardware
 - 💻 Building websites and tools for real problems
