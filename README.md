@@ -52,6 +52,4 @@ Mostly hardware and firmware, sometimes web apps. 👋 Hi there! I'm Apoorv, a f
   <a href="https://www.linkedin.com/in/apoorv-varshneya/"><img src="https://img.shields.io/badge/LinkedIn-connect-00e5ff?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=0d1117" alt="LinkedIn" /></a>
   <a href="https://apoorv-portfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-visit-39ff88?style=for-the-badge&logo=vercel&logoColor=39ff88&labelColor=0d1117" alt="Portfolio" /></a>
   <a href="mailto:apoorvarshneya@gmail.com"><img src="https://img.shields.io/badge/Email-write_me-00e5ff?style=for-the-badge&logo=gmail&logoColor=00e5ff&labelColor=0d1117" alt="Email" /></a>
-</p>
 
-<p align="center" style="color:#8aa4b8">These infographics were generated using <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> and <a href="https://github.com/Platane/snk">Platane/snk</a></p>
