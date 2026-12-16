@@ -1,35 +1,57 @@
-<img src="banner.svg" alt="Apoorv Arshneya banner" width="100%" />
+<img src="banner.svg" alt="Apoorv Varshneya - R&D Engineer (Embedded Systems) and aspiring Edge AI Engineer" width="100%" />
 
-## Connect with me 🤝
+<h3 align="center">Hardware &amp; firmware R&amp;D, moving toward on-device AI</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apoorv-varshneya/)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=flat&logo=instagram&logoColor=white)](https://instagram.com/YOUR-ID)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=flat&logo=gmail&logoColor=white)](mailto:apoorvarshneya@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat&logo=github&logoColor=white)](https://github.com/apoorvarshneya)
+Mostly hardware and firmware, sometimes web apps. 👋 Hi there! I'm Apoorv, a final-year nursing intern who builds with embedded systems and edge AI on the side.
 
-## About Me 😊
+## 👤 About me
 
-<img align="right" width="170" src="https://github.com/apoorvarshneya.png" alt="avatar" />
+- 🩺 Final-year nursing intern
+- 🔧 Working on embedded systems and microcontroller projects
+- 🧠 Learning on-device AI: running models on small hardware
+- 💻 Building websites and tools for real problems
+- 🤝 Open to collaborating on embedded, IoT and edge AI projects
 
-- new new new
-- 💻 Building websit and AI tools alongside my nursing internship
-- 🤖 Exploring the best AI tools in every field
-- 🎯 Currently learning: web development & AI agents
-- 🤝 Looking to collaborate on web and AI projects
-- 📫 How to reach me: **YOUR-EMAIL**
+## 🚀 What I'm building
 
-<br clear="right" />
+> Want to know what I'm currently working on?
+> Check out my [repositories](https://github.com/apoorvarshneya?tab=repositories) or the pinned projects below.
+>
+> - [`Chatbot_v1`](https://github.com/apoorvarshneya/Chatbot_v1): a ChatGPT-style AI platform with an e-ink theme, multiple free APIs and automatic model switching
+> - [`QuickDrop`](https://github.com/apoorvarshneya/QuickDrop): send files from Android to iPhone over the same Wi-Fi, with no server upload
+> - On-device AI agents that can use apps on a phone: in the research stage
+>
+> *Thanks for stopping by!*
 
-## Stats
+## 🧰 Tech I use & am learning
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=apoorvarshneya&theme=dark&background=0D1117&border=30363D&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9E9E9E" alt="streak" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=apoorvarshneya&show_icons=true&theme=github_dark&rank_icon=github&include_all_commits=true&count_private=true" alt="github stats" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,python,js,html,css,linux,git,vercel&theme=dark&perline=11" alt="skills" />
+</p>
+
+## 📊 GitHub stats
+
+![Contribution snake](dist/github-contribution-grid-snake-dark.svg)
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com/?user=apoorvarshneya&theme=dark&background=0D1117&border=1F2A37&ring=00E5FF&fire=39FF88&currStreakLabel=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8AA4B8" alt="streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=apoorvarshneya&show_icons=true&rank_icon=github&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&icon_color=39ff88&border_color=1f2a37&ring_color=00e5ff" alt="github stats" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorvarshneya&layout=compact&theme=github_dark&langs_count=6" alt="top languages" />
-  <img height="170" src="https://github-readme-activity-graph.vercel.app/graph?username=apoorvarshneya&bg_color=1a1a3e&color=ff6b81&line=ff6b81&point=ffffff&area=true&area_color=ff6b81&hide_border=true&custom_title=Contributions%20in%20the%20last%20year" alt="activity graph" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorvarshneya&layout=compact&langs_count=6&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&border_color=1f2a37" alt="top languages" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=apoorvarshneya&bg_color=0d1117&color=00e5ff&line=00e5ff&point=ffffff&area=true&area_color=00e5ff&hide_border=true&custom_title=Contributions%20in%20the%20last%20year" alt="activity graph" />
+</p>
+
+## 📫 Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/apoorv-varshneya/"><img src="https://img.shields.io/badge/LinkedIn-connect-00e5ff?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="https://apoorv-portfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-visit-39ff88?style=for-the-badge&logo=vercel&logoColor=39ff88&labelColor=0d1117" alt="Portfolio" /></a>
+  <a href="mailto:apoorvarshneya@gmail.com"><img src="https://img.shields.io/badge/Email-write_me-00e5ff?style=for-the-badge&logo=gmail&logoColor=00e5ff&labelColor=0d1117" alt="Email" /></a>
+</p>
+
+<p align="center" style="color:#8aa4b8">These infographics were generated using <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> and <a href="https://github.com/Platane/snk">Platane/snk</a></p>
