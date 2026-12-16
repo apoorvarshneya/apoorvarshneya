@@ -2,9 +2,9 @@
 
 ## Connect with me 🤝
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-ID)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apoorv-varshneya/)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=flat&logo=instagram&logoColor=white)](https://instagram.com/YOUR-ID)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=flat&logo=gmail&logoColor=white)](mailto:apoorvarshneya@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat&logo=github&logoColor=white)](https://github.com/apoorvarshneya)
 
 ## About Me 😊
