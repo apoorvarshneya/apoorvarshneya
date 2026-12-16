@@ -31,7 +31,7 @@ Mostly hardware and firmware, sometimes web apps. 👋 Hi there! I'm Apoorv, a f
 
 ## 📊 GitHub stats
 
-![Contribution snake](dist/github-contribution-grid-snake-dark.svg)
+![Contribution snake](snake.svg)
 
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=apoorvarshneya&theme=dark&background=0D1117&border=1F2A37&ring=00E5FF&fire=39FF88&currStreakLabel=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8AA4B8" alt="streak" />
