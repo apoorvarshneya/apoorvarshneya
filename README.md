@@ -1,6 +1,6 @@
 <img src="banner.svg" alt="Apoorv Varshneya - R&D Engineer (Embedded Systems) and aspiring Edge AI Engineer" width="100%" />
 
-<h2 align="center">Embedded Systems &amp;  R&amp;D Engineer, moving toward On-Device AI</h2>
+<h3 align="center">Embedded Systems &amp;  R&amp;D Engineer, moving toward On-Device AI</h3>
 
 <div align="center">👋 Hi, I'm Apoorv - an Electronics R&D Engineer passionate about emerging technologies, building hardware with firmware, and exploring embedded systems, PCB design, Edge AI, and Niche Software. Always experimenting, learning, and bringing ideas to life.🚀</div>
 
