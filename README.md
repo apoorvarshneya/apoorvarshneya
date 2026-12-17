@@ -18,7 +18,7 @@
 > Check out my [repositories](https://github.com/apoorvarshneya?tab=repositories) or the pinned projects below.
 >
 > - [`Chatbot_v1`](https://github.com/apoorvarshneya/Chatbot_v1): a ChatGPT-style AI platform with an e-ink theme, multiple free APIs and automatic model switching
-> - [`QuickDrop`](https://github.com/apoorvarshneya/QuickDrop): send files from Android to iPhone over the same Wi-Fi, with no server upload
+> - [`QuickDrop`](https://github.com/apoorvarshneya/androtoios_v2-by-apoorv): send files from Android to iPhone over the same Wi-Fi, with no server upload
 > - On-device AI agents that can use apps on a phone: in the research stage
 >
 > *Thanks for stopping by!*
