@@ -25,9 +25,60 @@
 
 ## 🧰 Tech I use & am learning
 
+
+
+<h2 align="center">⚙️ Technologies & Tools</h2>
+
+<!-- Programming & Development -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,python,js,html,css,linux,git,vercel&theme=dark&perline=11" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,raspberrypi,linux,git,github,vscode,androidstudio,html,vercel&theme=dark&perline=6" alt="Programming & Development"/>
 </p>
+
+<!-- Embedded Systems & Protocols -->
+<h2 align="center">🔌 Embedded Systems & Protocols</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/nRF52840-00A9CE?style=for-the-badge&logo=nordicsemiconductor&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/UART-555555?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/I2C-555555?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SPI-555555?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RS485-555555?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BLE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LoRa-00A86B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Ethernet-555555?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Wi--Fi-0052CC?style=for-the-badge&logo=wifi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GNSS%2FGPS-00897B?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+</p>
+
+<!-- Hardware & Engineering -->
+<h2 align="center">🛠️ Hardware & Engineering Tools</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FreeCAD-418FBA?style=for-the-badge"/>
+  <br/>
+  <img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/J--Link-007ACC?style=for-the-badge"/>
+</p>
+
+<!-- AI & Emerging Technologies -->
+<h2 align="center">🤖 AI & Emerging Technologies</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/Edge_AI-7B42BC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TinyML-FF6F00?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IoT-00897B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Firmware_Automation-00599C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Assisted_Development-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+</p>
+
 
 ## 📊 GitHub stats
 
