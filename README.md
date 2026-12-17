@@ -1,16 +1,16 @@
 <img src="banner.svg" alt="Apoorv Varshneya - R&D Engineer (Embedded Systems) and aspiring Edge AI Engineer" width="100%" />
 
-<h3 align="center">Hardware &amp; firmware R&amp;D, moving toward on-device AI</h3>
+<h2 align="center">Embedded Systems &amp;  R&amp;D Engineer, moving toward On-Device AI</h2>
 
-Mostly hardware and firmware, sometimes web apps. 👋 Hi there! I'm Apoorv, a final-year nursing intern who builds with embedded systems and edge AI on the side.
+<div align="center">👋 Hi, I'm Apoorv - an Electronics R&D Engineer passionate about emerging technologies, building hardware with firmware, and exploring embedded systems, PCB design, Edge AI, and Niche Software. Always experimenting, learning, and bringing ideas to life.🚀</div>
 
 ## 👤 About me
 
-- 🩺 Final-year 
-- 🔧 Working on embedded systems and microcontroller projects
-- 🧠 Learning on-device AI: running models on small hardware
-- 💻 Building websites and tools for real problems
-- 🤝 Open to collaborating on embedded, IoT and edge AI projects
+- ⚡ Electronics R&D Engineer working across hardware design, embedded systems, and firmware development.
+- 🤖 Exploring Edge AI, intelligent devices, automation, and emerging technologies.
+- 💻 Building practical tools, experimenting with software, and exploring AI-powered applications.
+- 🔧 Exploring hardware, firmware & software reverse engineering with AI and algorithms.
+- 🚀 Always curious about how things work and passionate about turning ideas into working technology.
 
 ## 🚀 What I'm building
 
