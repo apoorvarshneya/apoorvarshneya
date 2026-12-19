@@ -17,7 +17,7 @@
 > Want to know what I'm currently working on?
 > Check out my [repositories](https://github.com/apoorvarshneya?tab=repositories) or the pinned projects below.
 >
-> - [`Chatbot_v1`](https://github.com/apoorvarshneya/Chatbot_v1): a ChatGPT-style AI platform with an e-ink theme, multiple free APIs and automatic model switching
+> - [`NeuriX`](https://github.com/apoorvarshneya/NeuriX): a ChatGPT-style AI platform with an e-ink theme, multiple free APIs and automatic model switching
 > - [`QuickDrop`](https://github.com/apoorvarshneya/androtoios_v2-by-apoorv): send files from Android to iPhone over the same Wi-Fi, with no server upload
 > - [`Mock GPS`](https://github.com/apoorvarshneya/Mock-GPS): an ultra-lightweight Android utility to simulate and share custom GPS locations with ease
 > - On-device AI agents that can use apps on a phone: in the research stage
