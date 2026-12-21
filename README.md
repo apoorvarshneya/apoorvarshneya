@@ -94,9 +94,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorvarshneya&layout=compact&langs_count=6&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&border_color=1f2a37" alt="top languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=apoorvarshneya&bg_color=0d1117&color=00e5ff&line=00e5ff&point=ffffff&area=true&area_color=00e5ff&hide_border=true&custom_title=Contributions%20in%20the%20last%20year" alt="activity graph" />
-</p>
 
 ## 📫 Connect
 
