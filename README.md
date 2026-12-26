@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Apoorv Varshneya - R&D Engineer (Embedded Systems) and aspiring Edge AI Engineer" width="100%" />
+<img src="banner." alt="Apoorv Varshneya - R&D Engineer (Embedded Systems) and aspiring Edge AI Engineer" width="100%" />
 
 <h3 align="center">Embedded Systems &amp;  R&amp;D Engineer, moving toward On-Device AI</h3>
 
